@@ -1,6 +1,6 @@
-# Introduction to AI (DTU 02180, Spring 2026)
+# Introduction to AI (Spring 2026)
 
-Two projects from DTU's Introduction to Artificial Intelligence course, written in plain Python.
+Two projects from the Introduction to Artificial Intelligence course, written in plain Python.
 
 | Project | What it does | Folder |
 |---|---|---|
