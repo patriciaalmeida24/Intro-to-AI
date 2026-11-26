@@ -1,4 +1,4 @@
-# Introduction to AI (Spring 2026)
+# Introduction to AI (Spring 2026)  
 
 Two projects from the Introduction to Artificial Intelligence course, written in plain Python.
 
