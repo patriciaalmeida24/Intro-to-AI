@@ -7,7 +7,7 @@ Two projects from the Introduction to Artificial Intelligence course, written in
 | Mancala (Kalah) AI | Game engine and AI player using minimax with alpha-beta pruning, three heuristics, and benchmarks | [`mancala/`](mancala/) |
 | Belief revision engine | Propositional logic parser, CNF conversion, resolution-based entailment, and AGM-style contraction and revision | [`belief-revision/`](belief-revision/) |
 
-Both were group projects (Group 49: [ADD TEAMMATE NAMES]).
+Both were group projects.
 
 ---
 
